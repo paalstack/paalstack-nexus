@@ -33,7 +33,8 @@ jobs:
     name: ${{ github.ref == 'refs/heads/main' && 'Production Deploy' || 'Preview Deploy' }}
     runs-on: ubuntu-latest
     permissions:
-      pull-requests: write # needed to post preview URL comment on PRs
+      contents: read        # needed to clone the repository
+      pull-requests: write  # needed to post preview URL comment on PRs
 
     steps:
       - uses: actions/checkout@v7
