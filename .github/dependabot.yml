@@ -12,7 +12,7 @@ updates:
       - dependencies
 
   # Keep npm/pnpm dependencies up to date
-  - package-ecosystem: pnpm
+  - package-ecosystem: npm
     directory: /
     schedule:
       interval: weekly
