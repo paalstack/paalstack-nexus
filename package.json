@@ -9,7 +9,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit",
+    "type-check": "tsc --noEmit",
     "migrate": "node scripts/migrate.js",
     "migrate:all": "node scripts/migrate.js --all",
     "migrate:dry": "node scripts/migrate.js --dry"
